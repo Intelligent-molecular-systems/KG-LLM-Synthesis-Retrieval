@@ -87,12 +87,13 @@ Specialized evaluation for multi-step reaction pathway retrieval.
 
 ## Key Features
 
-### SMILES-Aware Processing
-The evaluation framework is specifically designed for chemical data, with special handling for SMILES notation in tokenization and normalization.
 
 ### Multi-Level Evaluation
-- **At a Cypher query Level**: Exact string matching and text similarity
-- **At a retrieval error**: 
+The evaluation framework operates at two complementary levels:
+- **Cypher Query Generation**: Evaluates the quality of generated Cypher queries through exact string matching, BLEU, METEOR, ROUGE-L scores, and syntax error detection
+- **Retrieved Results Quality**: 
+  - **Single-step retrieval**: Precision, Recall, and F1 metrics computed for the values under matched keys between predicted and ground truth results
+  - **Multi-step retrieval**: Exact path precision/recall/F1, partial path recall, exact path-set accuracy, path length match, and path count match for pathway validation
 
 ### Robust Key Matching
 The retrieval evaluation employs a sophisticated multi-pass key matching algorithm:
