@@ -1,0 +1,8 @@
+__pycache__/
+data/
+data_util/
+2-hop/
+multi-hop/
+figures/
+
+*.ipynb
