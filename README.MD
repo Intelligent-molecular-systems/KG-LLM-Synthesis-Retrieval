@@ -5,7 +5,7 @@ This repository is the official implementation of [Grounding Large Language Mode
 This is a comprehensive framework for querying chemical reaction databases using natural language. It converts user questions into Cypher queries, executes them against a Neo4j graph database, and optionally generates responses based on the retrieved information.
 
 <p align="center">
-<img width="500" alt="Cover" src="https://github.com/Intelligent-molecular-systems/KG-LLM-Synthesis-Retrieval/blob/main/cover_pipeline_scheme.png" />
+<img width="700" alt="Cover" src="https://github.com/Intelligent-molecular-systems/KG-LLM-Synthesis-Retrieval/blob/main/cover_pipeline_scheme.png" />
 
 ## Table of contents
 - [Abstract](#Abstract)
