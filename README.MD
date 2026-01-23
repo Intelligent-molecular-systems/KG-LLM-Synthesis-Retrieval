@@ -1,8 +1,11 @@
 # Grounding Large Language Models in Reaction Knowledge Graphs for Synthesis Retrieval
 
-This repository is the official implementation of [Grounding Large Language Models in Reaction Knowledge Graphs for Synthesis Retrieval](https://arxiv.org/abs/2601.16038), accepted at at [ML4Molecules 2025](https://moleculediscovery.github.io/workshop2025/) (ELLIS UnConference workshop), Copenhagen, Denmark, December 2, 2025 
+This repository is the official implementation of [Grounding Large Language Models in Reaction Knowledge Graphs for Synthesis Retrieval](https://arxiv.org/abs/2601.16038), accepted at [ML4Molecules 2025](https://moleculediscovery.github.io/workshop2025/) (ELLIS UnConference workshop), Copenhagen, Denmark, December 2, 2025 
 
 This is a comprehensive framework for querying chemical reaction databases using natural language. It converts user questions into Cypher queries, executes them against a Neo4j graph database, and optionally generated responses based on the retrieved information.
+
+<p align="center">
+<img width="500" alt="Cover" src="https://raw.githubusercontent.com/Intelligent-molecular-systems/KG-LLM-Synthesis-Retrieval/Cover_pipeline_scheme.png" />
 
 ## Table of contents
 - [Abstract](#Abstract)
